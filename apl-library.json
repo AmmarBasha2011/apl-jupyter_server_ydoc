@@ -1,20 +1,20 @@
 {
-  "name": "jupyter_server_ydoc",
-  "package": "jupyter-server-ydoc",
-  "version": "1.0.0",
-  "title": "مكتبة jupyter_server_ydoc — مكتبة jupyter_server_ydoc للغة APL للغة APL",
-  "description": "مكتبة jupyter_server_ydoc للغة APL. كلمات عربية للغة APL تلف حزمة jupyter_server_ydoc.",
-  "entry": "jupyter_server_ydoc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jupyter-server-ydoc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jupyter_server_ydoc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jupyter_server_ydoc"
+ "name": "jupyter_server_ydoc",
+ "package": "jupyter-server-ydoc",
+ "version": "1.0.0",
+ "title": "مكتبة jupyter_server_ydoc للغة APL",
+ "description": "مكتبة jupyter_server_ydoc للغة APL. كلمات عربية للغة APL تلف حزمة jupyter_server_ydoc.",
+ "entry": "jupyter_server_ydoc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jupyter-server-ydoc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jupyter_server_ydoc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jupyter_server_ydoc"
 }
